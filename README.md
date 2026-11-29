@@ -30,6 +30,7 @@ If you're building something ambitious and would value another experienced engin
 - [**Adversarial Review**](https://adversarial-review.com/): An open standard for evidence-backed, severity-rated code review.
 - [**Loops and Graphs**](https://loopsandgraphs.dev/): A control framework for AI coding agents built around deterministic checks and planned graphs.
 - [**RegicideOS**](https://regicideos.com/): An immutable AI-native Linux distribution with per-agent VMs, Turso audit trails, and atomic updates.
+- [**RegicideOSArch Asterinas harness**](https://github.com/awdemos/RegicideOSArch/tree/main/build-system/asterinas): Experimental build/run/test harness for booting the [Asterinas](https://github.com/asterinas/asterinas) kernel alongside the Arch-based RegicideOSArch image.
 - [**Compactation**](https://compactation.dev/): An open standard for evidence-backed agent context management, including capture, projection, verification, and rehydration.
 - [**Neuron Engineering**](https://neuronengineering.dev/): Research and engineering for inference-time model steering and neuron interventions.
 
@@ -42,6 +43,7 @@ These projects show the kind of problems I enjoy: AI infrastructure, systems sof
 | [**Merlin**](https://github.com/awdemos/merlin) | Multi-provider LLM routing in Rust with semantic routing, policy controls, cost and latency awareness, and observability. |
 | [**score-centering**](https://scorecentering.com/) | A commercial Rust library for differentiable per-token score centering in GRPO, PPO, and REINFORCE trainers, with a managed observability service. |
 | [**RegicideOS**](https://regicideos.com/) | An AI-native Linux distribution built on Gentoo, Btrfs, and COSMIC, with GPU and ML tooling integrated into the system. |
+| [**RegicideOSArch / Asterinas**](https://github.com/awdemos/RegicideOSArch/tree/main/build-system/asterinas) | Experimental harness for building, booting, and testing the Asterinas kernel with an Arch-based RegicideOS environment. |
 | [**gpt2.s**](https://github.com/awdemos/gpt2.s) | GPT-2 small in handwritten AArch64 assembly with raw syscalls and output verified against PyTorch. |
 | [**needle-rs**](https://github.com/awdemos/needle-rs) | A pure Rust runtime for on-device tool calling, including quantized model loading, incremental inference, and grammar-constrained decoding. |
 | [**MAS-Steer**](https://github.com/awdemos/mas-steer) | A Rust multi-agent search system for discovering activation-steering interventions while measuring damage to model behavior. |
