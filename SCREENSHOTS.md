@@ -422,17 +422,12 @@ After creating screenshots/GIFs, update each demo's README.md to include them:
 
 ### GPU Utilization
 
-![GPU Utilization](images/gpu-utilization.png)
-
 ### Inference Performance
-
-![Inference Response](images/inference-response.png)
 
 ## Demos
 
 ### Multi-Agent Coordination
 
-![Agent Coordination](images/agent-coordination.gif)
 ```
 
 ---

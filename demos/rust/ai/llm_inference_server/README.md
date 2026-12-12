@@ -384,7 +384,7 @@ async fn health_check() -> Json<HealthStatus> {
 
 ## Benchmarks
 
-See [demos/rust/rust_matrix_multiplication](../rust_matrix_multiplication/) for CUDA performance.
+See [demos/rust/rust_matrix_multiplication](../../rust_matrix_multiplication/) for CUDA performance.
 
 | Operation          | Python  | Rust     | Speedup           |
 | ------------------ | ------- | -------- | ----------------- |
@@ -409,5 +409,5 @@ This server demonstrates all five using Rust.
 **See Also:**
 
 - [Rust for AI Guide](https://awdemos.github.io/demos/docs/blog/rust-for-ai/)
-- [Matrix Multiplication Demo](../rust_matrix_multiplication/)
+- [Matrix Multiplication Demo](../../rust_matrix_multiplication/)
 - [Merlin Router](https://github.com/awdemos/merlin/)

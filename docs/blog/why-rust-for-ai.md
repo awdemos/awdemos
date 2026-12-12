@@ -399,7 +399,7 @@ Rust for AI isn't about being "faster"—it's about being **production-ready**:
 ---
 
 **See Also:**
-- [Complete Rust for AI Guide](../Rust-for-AI-Guide.md) - Deep dive into ecosystem
+- [Complete Rust for AI Guide](rust-for-ai.md) - Deep dive into ecosystem
 - [Performance Benchmarks](https://awdemos.github.io/demos/BENCHMARKS.md) - Quantifiable metrics
 - [LLM Inference Server Demo](https://github.com/awdemos/demos/tree/main/rust/ai/llm_inference_server) - Production-ready example
 
