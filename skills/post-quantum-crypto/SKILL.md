@@ -77,15 +77,30 @@ by the standing rule, not by recipes here).
      -N '' -C "<purpose> <YYYY-MM>" -f "$HOME/.ssh/github_pq_sign"
    ```
 
-   Completion: `.pub` exists and `ssh-keygen -Lf <pub>.pub` shows the
-   composite type.
+   Completion: `.pub` exists and `ssh-keygen -lf <pub>.pub -E sha256`
+   shows the composite type (`-Lf` is for certificates and will
+   reject it).
 
-3. Sign/verify self-test before involving git or GitHub:
+3. Sign/verify self-test before involving git or GitHub. Two traps:
+   `-Y sign` writes the signature to stdout (no `-o` flag exists in
+   sign mode; a stray `-o` becomes a positional "file to sign"), and
+   `-Y verify` takes the ALLOWED SIGNERS file via `-f` (`-r` is
+   revocation-only). The allowed-signers line is
+   `<identity> <keytype> <base64blob>` (authorized_keys shape):
 
    ```bash
-   echo test | "$HOME/.local/opt/openssh-10.6/bin/ssh-keygen" -Y sign -n git -f "$HOME/.ssh/github_pq_sign" -o /tmp/sig
-   "$HOME/.local/opt/openssh-10.6/bin/ssh-keygen" -Y verify -n git -I "<email>" -s /tmp/sig -f "$HOME/.ssh/github_pq_sign.pub" -r /tmp/allowed < /tmp/sig
+   K="$HOME/.local/opt/openssh-10.6/bin/ssh-keygen"
+   echo test | env -u SSH_AUTH_SOCK "$K" -Y sign -n git \
+     -f "$HOME/.ssh/github_pq_sign" > /tmp/sig
+   { echo -n "awdemos "; cat "$HOME/.ssh/github_pq_sign.pub"; } > /tmp/allowed
+   echo test | env -u SSH_AUTH_SOCK "$K" -Y verify -n git -I awdemos \
+     -s /tmp/sig -f /tmp/allowed
    ```
+
+   `env -u SSH_AUTH_SOCK` is required when the running ssh-agent is
+   older than 10.6: the agent refuses ML-DSA operations ("agent
+   refused operation") instead of falling back to the key file.
+   Completion: `Good "git" signature ... with MLDSA44-ED25519 key`.
 
 4. Add to GitHub as a SIGNING key (needs `admin:ssh_signing_key`
    scope: `gh auth refresh -h github.com -s admin:ssh_signing_key`):
@@ -94,12 +109,15 @@ by the standing rule, not by recipes here).
    gh ssh-key add "$HOME/.ssh/github_pq_sign.pub" --type signing
    ```
 
-5. Point git at it (per-repo or global):
+5. Point git at it (per-repo or global). `gpg.ssh.allowedSignersFile`
+   is required for `git verify-commit` (line format:
+   `<email> <keytype> <base64blob>`):
 
    ```bash
    git config gpg.format ssh
    git config user.signingKey "$HOME/.ssh/github_pq_sign.pub"
-   git config gpg.ssh.program "$HOME/.local/opt/openssh-10.6/bin/ssh-keygen"
+   git config gpg.ssh.program "$HOME/.local/bin/git-ssh-sign"  # wrapper: unset SSH_AUTH_SOCK; exec 10.6 ssh-keygen
+   git config gpg.ssh.allowedSignersFile "$HOME/.config/git/allowed_signers"
    git config commit.gpgsign true
    ```
 
@@ -119,6 +137,10 @@ by the standing rule, not by recipes here).
   refreshed; that is a scope error, not a bad key.
 - Do not shadow the system `ssh-keygen` in `~/.local/bin` unless
   intentional; point `gpg.ssh.program` at the 10.6 binary instead.
+- A pre-10.6 ssh-agent in `SSH_AUTH_SOCK` makes signing fail with
+  "agent refused operation" (it does not fall back to the key file).
+  Bypass with `env -u SSH_AUTH_SOCK`, or wrap in a small script that
+  unsets it and execs the 10.6 `ssh-keygen`.
 - Fedora/RHEL lag: distro OpenSSH (10.2-era) lacks PQ sigs. Check
   `ssh -V` before assuming, and rebuild rather than waiting.
 
