@@ -54,6 +54,7 @@ by the standing rule, not by recipes here).
 | GitHub's key REGISTRATION endpoint rejects `ssh-mldsa44-ed25519`: its validator only accepts `ssh-(rsa\|dss\|ed25519)`, `ecdsa-sha2-nistp*`, and `sk-*@openssh.com`. ssh_data can verify PQ signatures, but you cannot upload a PQ key (tested 2026-12-22, HTTP 422 "Invalid property /key"). Strongest type GitHub accepts today: `ssh-ed25519` (verified badge confirmed via commits API, `verification.reason: valid`) | live API error + verified test commit |
 | Fedora 44 ships OpenSSH 10.2p1: no PQ signature support (`ssh-keygen -t ml-dsa`/`mldsa44-ed25519` unknown); build 10.6p1 from source for keygen | `ssh -V`, binary strings, release notes |
 | Git SSH signing: `gpg.format=ssh`, `user.signingKey`, optional `gpg.ssh.program` for a non-default ssh-keygen; needs git >= 2.34 | git docs / GitHub docs |
+| PQ key exchange is live and needs no enabling: Fedora 44's 10.2p1 client and the 10.6 build both negotiate `mlkem768x25519-sha256` (hybrid ML-KEM-768+X25519) with github.com by default; all ML-KEM hybrids lead the default KexAlgorithms list, `WarnWeakCrypto` (on since 10.1) warns on any non-PQ fallback. Do not pin PQ-only: legacy hosts then hard-fail instead of warning-and-falling-back | live `ssh -v -T git@github.com` + `ssh -Q kex`, 2026-12-22 |
 
 ## Procedure: PQ SSH signing key
 
