@@ -51,6 +51,7 @@ by the standing rule, not by recipes here).
 | OpenSSH 10.1 removed experimental XMSS support; added client `WarnWeakCrypto` for non-PQ key agreement; 10.6 added the server-side option | openssh.com/txt/release-10.1, release-10.6 |
 | ML-DSA signing/verification requires OpenSSL 3.5+ (both OpenSSH and ssh_data state this) | release notes; github/ssh_data README |
 | GitHub verifies SSH commit signatures with `github/ssh_data` (Ruby); ssh_data 2.1 (2026-12-03) supports ML-DSA-44/Ed25519: public keys, unencrypted OpenSSH private keys, certificates; sign/verify needs OpenSSL 3.5+ | github.com/github/ssh_data README + commit history |
+| GitHub's key REGISTRATION endpoint rejects `ssh-mldsa44-ed25519`: its validator only accepts `ssh-(rsa\|dss\|ed25519)`, `ecdsa-sha2-nistp*`, and `sk-*@openssh.com`. ssh_data can verify PQ signatures, but you cannot upload a PQ key (tested 2026-12-22, HTTP 422 "Invalid property /key"). Strongest type GitHub accepts today: `ssh-ed25519` (verified badge confirmed via commits API, `verification.reason: valid`) | live API error + verified test commit |
 | Fedora 44 ships OpenSSH 10.2p1: no PQ signature support (`ssh-keygen -t ml-dsa`/`mldsa44-ed25519` unknown); build 10.6p1 from source for keygen | `ssh -V`, binary strings, release notes |
 | Git SSH signing: `gpg.format=ssh`, `user.signingKey`, optional `gpg.ssh.program` for a non-default ssh-keygen; needs git >= 2.34 | git docs / GitHub docs |
 
@@ -103,10 +104,13 @@ by the standing rule, not by recipes here).
    Completion: `Good "git" signature ... with MLDSA44-ED25519 key`.
 
 4. Add to GitHub as a SIGNING key (needs `admin:ssh_signing_key`
-   scope: `gh auth refresh -h github.com -s admin:ssh_signing_key`):
+   scope: `gh auth refresh -h github.com -s admin:ssh_signing_key`).
+   GitHub currently rejects PQ key types at registration (see facts
+   table): register an `ssh-ed25519` key for the Verified badge and
+   keep the PQ key for the day the validator opens up.
 
    ```bash
-   gh ssh-key add "$HOME/.ssh/github_pq_sign.pub" --type signing
+   gh ssh-key add "$HOME/.ssh/github_ed25519_sign.pub" --type signing
    ```
 
 5. Point git at it (per-repo or global). `gpg.ssh.allowedSignersFile`
