@@ -682,7 +682,7 @@ nsight view ./cuda_kernels --show-all
 *Last Updated: January 2026*
 
 **See Also:**
-- [CUDA Rust Performance Deep Dive](../cuda-rust-performance/) - Previous deep dive
+- [CUDA Rust Performance Deep Dive](cuda-rust-performance.md) - Previous deep dive
 - [rust_matrix_multiplication Demo](https://github.com/awdemos/demos/tree/main/rust/rust_matrix_multiplication) - Working CUDA example
 - [Rust for AI Guide](https://awdemos.github.io/demos/docs/blog/rust-for-ai/) - Why Rust for AI workloads
 

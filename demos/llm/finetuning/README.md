@@ -109,7 +109,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](../../../LICENSE) file for details.
 ```
 
 This README accurately reflects the current implementation, focusing on the core features of your adaptive boundary experiment with reverse reasoning. It provides clear instructions for installation, configuration, and usage, making it easier for others to understand and use your project.

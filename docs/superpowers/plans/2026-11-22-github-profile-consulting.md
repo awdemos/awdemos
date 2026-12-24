@@ -110,9 +110,9 @@ These projects show the kind of problems I enjoy: AI infrastructure, systems sof
 | [**needle-rs**](https://github.com/awdemos/needle-rs) | A pure Rust runtime for on-device tool calling, including quantized model loading, incremental inference, and grammar-constrained decoding. |
 | [**MAS-Steer**](https://github.com/awdemos/mas-steer) | A Rust multi-agent search system for discovering activation-steering interventions while measuring damage to model behavior. |
 | [**tiny-lm-rs**](https://github.com/awdemos/tiny-lm-rs) | A Rust and WebAssembly GPT that trains live in the browser using handwritten, finite-difference-checked backpropagation. |
-| [**oxidatedBSD**](docs/projects/oxidatedbsd.md) | An unpublished `no_std` amd64 OS with an interactive shell, disk-loaded programs, per-process address spaces, and preemptible syscalls. |
+| [**oxidatedBSD**](../../projects/oxidatedbsd.md) | An unpublished `no_std` amd64 OS with an interactive shell, disk-loaded programs, per-process address spaces, and preemptible syscalls. |
 
-You can find more open-source experiments and reference architectures in my [project index](PROJECTS.md) and [awdemos repository](https://github.com/awdemos/awdemos).
+You can find more open-source experiments and reference architectures in my [project index](../../../PROJECTS.md) and [awdemos repository](https://github.com/awdemos/awdemos).
 
 ## Experience you can draw on
 
@@ -128,7 +128,7 @@ I aim to make collaboration straightforward: listen carefully, share context, be
 
 ## Open source
 
-Many of my experiments are public, including rough drafts, research implementations, and production-oriented tools. You're welcome to explore them, open an issue, or share an idea. If you'd like to contribute, please start with [CONTRIBUTING.md](CONTRIBUTING.md).
+Many of my experiments are public, including rough drafts, research implementations, and production-oriented tools. You're welcome to explore them, open an issue, or share an idea. If you'd like to contribute, please start with [CONTRIBUTING.md](../../../CONTRIBUTING.md).
 
 ## Get in touch
 

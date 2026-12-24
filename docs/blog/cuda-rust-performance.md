@@ -729,7 +729,7 @@ async fn multi_gpu_matmul(
 ---
 
 **See Also:**
-- [Rust for AI Guide](../rust-for-ai/) - Why Rust for AI workloads
+- [Rust for AI Guide](rust-for-ai.md) - Why Rust for AI workloads
 - [Matrix Multiplication Demo](https://github.com/awdemos/demos/tree/main/rust/rust_matrix_multiplication) - Complete implementation
 - [Performance Benchmarks](https://awdemos.github.io/demos/BENCHMARKS.md) - All benchmarks in one place
 
