@@ -1,98 +1,99 @@
-<div align="center">
+# Andrew White
 
-# Hi, I'm Andrew White
+Personal portfolio repository for Andrew White, an AI infrastructure and DevOps engineer. It collects demos, reference architectures, documentation, certificates, and links to open source projects rather than shipping a single installable tool.
 
-### I'm a professional AI consulting engineer for startups and big companies
+**[Discuss a project](https://vibecodingagency.com/strategy-call/)** · **[Consulting services](https://vibecodingagency.com/)** · **[Email](mailto:contact@vibecodingagency.com)**
 
-</div>
+## What is in this repository
 
-Thanks for stopping by. I help AI platform teams turn complex ideas into reliable, auditable systems.
+Most of the top level is Markdown. The directories hold the rest:
 
-Through [Vibe Coding Agency](https://vibecodingagency.com/), I partner with technical leaders on architecture, hands-on implementation, and careful debugging across model routing, private inference, GPU computing, Linux, and production operations.
+| Path | Contents |
+|---|---|
+| [`demos/`](demos/) | Runnable and reference demos, including [`demos/dagger-go-ci/`](demos/dagger-go-ci/) (Go continuous integration with Dagger) and [`demos/kubernetes/`](demos/kubernetes/) (Kubernetes deployments across clouds and languages). Many demo directories include their own README with setup steps. |
+| [`docs/`](docs/) | Written material, including project write-ups such as [oxidatedBSD](docs/projects/oxidatedbsd.md). |
+| [`sre/`](sre/) | Site reliability engineering notes. |
+| [`skills/`](skills/) | Skill and capability notes. |
+| [`dotfiles/`](dotfiles/) | Shell and tool configuration. |
+| [`security/`](security/) | Security notes and supply chain material. |
+| [`certs/`](certs/) | Certificates and course completions as PDFs and images. |
 
-I work with some of the largest namebrand companies you have heard of and stealth mode startups nobody has heard of.
+Nothing at the repository root is installed or run as a whole. To run something, open the README inside that demo directory, for example [`demos/dagger-go-ci/README.md`](demos/dagger-go-ci/README.md), [`demos/eks-pulumi-go-demo/README.md`](demos/eks-pulumi-go-demo/README.md), or [`demos/cdebug/README.md`](demos/cdebug/README.md).
 
-If you're building something ambitious and would value another experienced engineer, I'd be glad to hear about it.
+Other documents at the root worth knowing about:
 
-**[Discuss a project](https://vibecodingagency.com/strategy-call/)** · **[Explore consulting services](https://vibecodingagency.com/)** · **[Email me](mailto:contact@vibecodingagency.com)**
+- [PROJECTS.md](PROJECTS.md): index of demos and reference architectures.
+- [Resume.md](Resume.md): roles, dates, and certifications.
+- [ADVERSARIAL_REVIEW.md](ADVERSARIAL_REVIEW.md): the evidence-backed review standard applied to this repository.
+- [BENCHMARKS.md](BENCHMARKS.md), [COMPARISONS.md](COMPARISONS.md), [SCREENSHOTS.md](SCREENSHOTS.md), [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [History.md](History.md), [Research.md](Research.md).
 
 ## How I can help
 
-- **AI platform architecture:** Design practical, observable platforms for deploying and operating AI systems, from early technical decisions through production.
-- **Inference and model routing:** Build private inference stacks, model gateways, routing policies, and evaluation loops that balance quality, latency, cost, and control.
-- **GPU and Linux systems:** Work through the full stack, including GPU configuration, CUDA environments, Linux performance, storage, networking, and difficult system behavior.
-- **Production reliability:** Improve observability, reproducibility, security boundaries, and operational readiness so your team can run the system with confidence.
+- **AI platform architecture:** design and operate platforms for deploying AI systems, from early technical decisions through production.
+- **Inference and model routing:** private inference stacks, model gateways, routing policies, and evaluation loops that trade off quality, latency, cost, and control.
+- **GPU and Linux systems:** graphics processing unit (GPU) configuration, CUDA environments, Linux performance, storage, networking, and difficult system behavior.
+- **Production reliability:** observability, reproducibility, security boundaries, and operational readiness.
 
-## Products, standards, and research
+## Projects and standards
 
-- [**Vibe Coding Agency**](https://vibecodingagency.com/): AI infrastructure consulting and hands-on product engineering.
-- [**score-centering**](https://scorecentering.com/): Managed training observability for GRPO, PPO, and REINFORCE.
-- [**Adversarial Review**](https://adversarial-review.com/): An open standard for evidence-backed, severity-rated code review.
-- [**Loops and Graphs**](https://loopsandgraphs.dev/): A control framework for AI coding agents built around deterministic checks and planned graphs.
-- [**RegicideOS**](https://regicideos.com/): An immutable AI-native Linux distribution with per-agent VMs, Turso audit trails, and atomic updates.
-- [**RegicideOSArch Asterinas harness**](https://github.com/awdemos/RegicideOSArch/tree/main/build-system/asterinas): Experimental build/run/test harness for booting the [Asterinas](https://github.com/asterinas/asterinas) kernel alongside the Arch-based RegicideOSArch image.
-- [**Compactation**](https://compactation.dev/): An open standard for evidence-backed agent context management, including capture, projection, verification, and rehydration.
-- [**Neuron Engineering**](https://neuronengineering.dev/): Research and engineering for inference-time model steering and neuron interventions.
-
-## Selected products and engineering work
-
-These projects show the kind of problems I enjoy: AI infrastructure, systems software, model internals, and tools that make complex behavior easier to understand.
-
-| Project | What it demonstrates |
+| Project | What it is |
 |---|---|
-| [**Merlin**](https://github.com/awdemos/merlin) | Multi-provider LLM routing in Rust with semantic routing, policy controls, cost and latency awareness, and observability. |
-| [**score-centering**](https://scorecentering.com/) | A commercial Rust library for differentiable per-token score centering in GRPO, PPO, and REINFORCE trainers, with a managed observability service. |
-| [**RegicideOS**](https://regicideos.com/) | An AI-native Linux distribution built on Gentoo, Btrfs, and COSMIC, with GPU and ML tooling integrated into the system. |
-| [**RegicideOSArch / Asterinas**](https://github.com/awdemos/RegicideOSArch/tree/main/build-system/asterinas) | Experimental harness for building, booting, and testing the Asterinas kernel with an Arch-based RegicideOS environment. |
-| [**gpt2.s**](https://github.com/awdemos/gpt2.s) | GPT-2 small in handwritten AArch64 assembly with raw syscalls and output verified against PyTorch. |
-| [**needle-rs**](https://github.com/awdemos/needle-rs) | A pure Rust runtime for on-device tool calling, including quantized model loading, incremental inference, and grammar-constrained decoding. |
-| [**MAS-Steer**](https://github.com/awdemos/mas-steer) | A Rust multi-agent search system for discovering activation-steering interventions while measuring damage to model behavior. |
-| [**tiny-lm-rs**](https://github.com/awdemos/tiny-lm-rs) | A Rust and WebAssembly GPT that trains live in the browser using handwritten, finite-difference-checked backpropagation. |
-| [**oxidatedBSD**](docs/projects/oxidatedbsd.md) | An unpublished `no_std` amd64 OS with an interactive shell, disk-loaded programs, per-process address spaces, and preemptible syscalls. |
+| [**Vibe Coding Agency**](https://vibecodingagency.com/) | AI infrastructure consulting and product engineering. |
+| [**score-centering**](https://scorecentering.com/) | Rust library for differentiable per-token score centering in reinforcement learning trainers (GRPO, PPO, and REINFORCE), with a managed observability service. |
+| [**Adversarial Review**](https://adversarial-review.com/) | An open standard for evidence-backed, severity-rated code review. |
+| [**Loops and Graphs**](https://loopsandgraphs.dev/) | A control framework for AI coding agents built around deterministic checks and planned graphs. |
+| [**RegicideOS**](https://regicideos.com/) | An AI-native Linux distribution built on Gentoo, Btrfs (a copy-on-write Linux file system), and the COSMIC desktop, with GPU and machine learning tooling integrated into the system. |
+| [**RegicideOSArch / Asterinas harness**](https://github.com/awdemos/RegicideOSArch/tree/main/build-system/asterinas) | Experimental build, boot, and test harness for the [Asterinas](https://github.com/asterinas/asterinas) kernel with an Arch-based image. |
+| [**Compactation**](https://compactation.dev/) | An open standard for agent context management: capture, projection, verification, and rehydration. |
+| [**Neuron Engineering**](https://neuronengineering.dev/) | Research and engineering for inference-time model steering and neuron interventions. |
+| [**Merlin**](https://github.com/awdemos/merlin) | Multi-provider large language model (LLM) routing in Rust, with semantic routing, policy controls, cost and latency awareness, and observability. |
+| [**gpt2.s**](https://github.com/awdemos/gpt2.s) | GPT-2 small in handwritten AArch64 assembly (64-bit ARM) with raw syscalls, output checked against PyTorch. |
+| [**needle-rs**](https://github.com/awdemos/needle-rs) | Pure Rust runtime for on-device tool calling: quantized model loading, incremental inference, and grammar-constrained decoding. |
+| [**MAS-Steer**](https://github.com/awdemos/mas-steer) | Rust multi-agent search for activation-steering interventions, measuring the damage each one does to model behavior. |
+| [**tiny-lm-rs**](https://github.com/awdemos/tiny-lm-rs) | Rust and WebAssembly GPT that trains in the browser using handwritten backpropagation checked with finite differences. |
+| [**oxidatedBSD**](docs/projects/oxidatedbsd.md) | Unpublished `no_std` (no Rust standard library) amd64 operating system with an interactive shell, disk-loaded programs, per-process address spaces, and preemptible syscalls. |
 
-You can find more open-source experiments and reference architectures in my [project index](PROJECTS.md) and [awdemos repository](https://github.com/awdemos/awdemos).
+More experiments and reference architectures are in the [project index](PROJECTS.md).
 
-## Experience you can draw on
+## Background
 
-By day, I'm an AI Factory Lead at a Fortune 500 company, collaborating with NVIDIA on infrastructure designed to ship reliably and quickly. Previously, I was lead AI infrastructure engineer at the Helix Center for Applied AI, worked on symbolic AI at Cycorp under Dr. Doug Lenat, built Top 500 HPC systems, and spent time at OpenDNS and the Wikimedia Foundation.
+I am an AI Factory Lead at a Fortune 500 company, working with NVIDIA on infrastructure designed to ship reliably and quickly. Before that I was lead AI infrastructure engineer at the Helix Center for Applied AI, worked on symbolic AI at Cycorp under Dr. Doug Lenat, built Top 500 high performance computing (HPC) systems, and spent time at OpenDNS and the Wikimedia Foundation.
 
-That background helps me move comfortably between business constraints, platform architecture, and low-level technical details. I care about finding the useful path forward and leaving your team with a system it can understand and own.
+Roles, dates, and certifications are listed in [Resume.md](Resume.md), and the certificates themselves are in [`certs/`](certs/).
 
 ## For recruiters and hiring managers
 
-- [Résumé](Resume.md): roles, dates, and certifications in one page.
-- [Project index](PROJECTS.md): the full map of demos and reference architectures.
-- [Merlin](https://github.com/awdemos/merlin), [gpt2.s](https://github.com/awdemos/gpt2.s), and [vocab_surgery](demos/llm/vocab_surgery/): three places to start reading real code.
-- [ADVERSARIAL_REVIEW.md](ADVERSARIAL_REVIEW.md): the evidence-backed review standard used for this repository.
+- [Resume.md](Resume.md): roles, dates, and certifications.
+- [PROJECTS.md](PROJECTS.md): the full map of demos and reference architectures.
+- [Merlin](https://github.com/awdemos/merlin), [gpt2.s](https://github.com/awdemos/gpt2.s), and [vocab_surgery](demos/llm/vocab_surgery/): three places to start reading code.
+- [ADVERSARIAL_REVIEW.md](ADVERSARIAL_REVIEW.md): the review standard used here.
 
 ## How I work
 
-I care about systems you can inspect, reproduce, and maintain. I prefer small, composable tools, clear interfaces, useful tests, and documentation that explains important decisions. For AI systems, that means models you can evaluate, data you can control, and infrastructure your team can understand.
-
-I aim to make collaboration straightforward: listen carefully, share context, be candid about tradeoffs, and focus on work that creates lasting value for your team.
+I prefer small, composable tools, clear interfaces, useful tests, and documentation that explains decisions. For AI systems that means models you can evaluate, data you can control, and infrastructure your team can read and maintain.
 
 ## Open source
 
-Many of my experiments are public, including rough drafts, research implementations, and production-oriented tools. You're welcome to explore them, open an issue, or share an idea. If you'd like to contribute, please start with [CONTRIBUTING.md](CONTRIBUTING.md).
+Many experiments here are public, including rough drafts and research implementations. Open an issue or share an idea. To contribute, start with [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Translations
+
+This README is also available in [Welsh](README_cy.md), [German](README_de.md), [Greek](README_el.md), [Spanish](README_es.md), [French](README_fr.md), [Hindi](README_hi.md), [Japanese](README_ja.md), [Latin](README_la.md), [Portuguese](README_pt.md), [Russian](README_ru.md), [Swedish](README_sv.md), [Urdu](README_ur.md), and [Chinese](README_zh.md).
+
+## License
+
+See [LICENSE](LICENSE) for terms.
 
 ## Get in touch
 
-If you're responsible for an AI platform, planning a private inference deployment, or untangling a difficult systems problem, I'd be happy to discuss it.
-
-- **Discuss a project:** [Strategy call](https://vibecodingagency.com/strategy-call/)
+- **Project discussion:** [strategy call](https://vibecodingagency.com/strategy-call/)
 - **Consulting:** [Vibe Coding Agency](https://vibecodingagency.com/)
 - **Email:** [contact@vibecodingagency.com](mailto:contact@vibecodingagency.com)
 - **LinkedIn:** not available
 
 ---
 
-<div align="center">
-
 *Quotidie est ratio plenae laetitiae in miraculo vitae*<br>
 *Every day is the reason for complete joy in the miracle of life*
 
 *My favorite song is "Rainbow Connection" by Kermit the Frog from The Muppet Movie.*
-
-**© 2026 Andrew White**
-
-</div>
