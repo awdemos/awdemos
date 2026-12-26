@@ -34,6 +34,18 @@ Other documents at the root worth knowing about:
 - **GPU and Linux systems:** graphics processing unit (GPU) configuration, CUDA environments, Linux performance, storage, networking, and difficult system behavior.
 - **Production reliability:** observability, reproducibility, security boundaries, and operational readiness.
 
+## My books on Leanpub
+
+I write practical technical books for engineers building and running real systems. All are DRM-free (PDF and EPUB) with free samples on Leanpub, priced at $19 minimum ($29 suggested). Read launch posts and chapter highlights on [Andrew White Books](https://awdemos.github.io/books/).
+
+| Book | What it covers | Links |
+|---|---|---|
+| **[Managing Linux NVIDIA Drivers](https://leanpub.com/managing-linux-nvidia-drivers)** | 25 chapters on kernel modules, DKMS/akmods, Secure Boot MOK, Wayland and HDMI/DRM debugging, power management, open-source GPU doctor tools, CUDA, and OOM-safe AI inference. | [Leanpub](https://leanpub.com/managing-linux-nvidia-drivers) · [Highlights](https://awdemos.github.io/books/posts/managing-linux-nvidia-drivers.html) |
+| **[CUDA Rust in Practice](https://leanpub.com/cuda-rust-in-practice)** | 32 chapters plus 7 appendices on writing GPU kernels in Rust with `cuda-oxide` and `cuTile-rs`: ownership, SIMT, tensor cores, GEMM, and fused attention. | [Leanpub](https://leanpub.com/cuda-rust-in-practice) · [Highlights](https://awdemos.github.io/books/posts/cuda-rust-in-practice.html) |
+| **[vLLM in Production](https://leanpub.com/vllm-in-production)** | 25 chapters on running vLLM in production: the V1 scheduler, PagedAttention and KV cache, quantization, parallelism, and disaggregated serving. | [Leanpub](https://leanpub.com/vllm-in-production) · [Highlights](https://awdemos.github.io/books/posts/vllm-in-production.html) |
+| **[Booting the Unreachable](https://leanpub.com/booting-the-unreachable)** | 23 chapters on unlocking encrypted Fedora and RHEL servers remotely: Clevis/Tang, TPM2, FIDO2, WireGuard in initramfs, kexec, and layered recovery. | [Leanpub](https://leanpub.com/booting-the-unreachable) · [Highlights](https://awdemos.github.io/books/posts/booting-the-unreachable.html) |
+| **[The Plan 9 and 9front Book](https://leanpub.com/the-plan-9-and-9front-book)** | 25 chapters on using and programming Plan 9 and 9front: namespaces, 9P, Rio, Acme, `rc`, C, `mk`, `libthread`, and native applications. | [Leanpub](https://leanpub.com/the-plan-9-and-9front-book) · [Highlights](https://awdemos.github.io/books/posts/the-plan-9-and-9front-book.html) |
+
 ## Projects and standards
 
 | Project | What it is |
@@ -89,7 +101,9 @@ See [LICENSE](LICENSE) for terms.
 - **Project discussion:** [strategy call](https://vibecodingagency.com/strategy-call/)
 - **Consulting:** [Vibe Coding Agency](https://vibecodingagency.com/)
 - **Email:** [contact@vibecodingagency.com](mailto:contact@vibecodingagency.com)
-- **LinkedIn:** not available
+- **LinkedIn:** [linkedin.com/in/andrewwhite](https://linkedin.com/in/andrewwhite)
+- **X (Twitter):** [@awdemos](https://x.com/awdemos)
+- **Books:** [Andrew White Books](https://awdemos.github.io/books/)
 
 ---
 
