@@ -1,9 +1,9 @@
 # Andrew White
 
 <!-- product-intro-video -->
-<a href="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-intro.mp4"><img src="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-preview.gif" alt="Andrew White intro video preview (click for full video with sound)" width="100%"></a>
+<a href="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-intro.mp4?v=3"><img src="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-preview.gif?v=3" alt="Andrew White intro video preview (click for full video with sound)" width="100%"></a>
 
-<p align="center"><a href="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-intro.mp4">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-poster.jpg">Poster image</a></p>
+<p align="center"><a href="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/awdemos/releases/download/intro-video/awdemos-awdemos-poster.jpg?v=3">Poster image</a></p>
 <!-- /product-intro-video -->
 
 
