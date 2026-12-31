@@ -2,7 +2,7 @@
 
 Personal portfolio repository for Andrew White, an AI infrastructure and DevOps engineer. It collects demos, reference architectures, documentation, certificates, and links to open source projects rather than shipping a single installable tool.
 
-**[Discuss a project](https://vibecodingagency.com/strategy-call/)** · **[Consulting services](https://vibecodingagency.com/)** · **[Email](mailto:contact@vibecodingagency.com)**
+**[Discuss a project](https://vibecodingagency.com/strategy-call/)** · **[Consulting services](https://vibecodingagency.com/)** · **[Sponsor on GitHub](https://github.com/sponsors/awdemos)** · **[Email](mailto:contact@vibecodingagency.com)**
 
 ## What is in this repository
 
